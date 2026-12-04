@@ -3,6 +3,12 @@
   "name": "cf-redirect-worker",
   "main": "src/index.js",
   "compatibility_date": "2026-12-04",
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  },
   "routes": [
     {
       "pattern": "lovedolove.loc.cc",
