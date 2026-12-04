@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "cf-redirect-worker",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-04",
+  "routes": [
+    {
+      "pattern": "lovedolove.loc.cc",
+      "custom_domain": true
+    },
+    {
+      "pattern": "aifadian.loc.cc",
+      "custom_domain": true
+    }
+  ]
+}
